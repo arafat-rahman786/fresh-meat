@@ -204,6 +204,27 @@
   .top-0 {
     top: 0px;
   }
+  .top-\[0\] {
+    top: 0;
+  }
+  .top-\[4px\] {
+    top: 4px;
+  }
+  .top-\[30px\] {
+    top: 30px;
+  }
+  .top-\[40px\] {
+    top: 40px;
+  }
+  .top-\[45px\] {
+    top: 45px;
+  }
+  .top-\[48px\] {
+    top: 48px;
+  }
+  .top-\[50px\] {
+    top: 50px;
+  }
   .right-0 {
     right: 0px;
   }
